@@ -132,8 +132,9 @@ the problem in the notes of a new submission using the correct link.
 
 - **Share the atlas** with students, colleagues and your DFIR community.
 - **Problems with the website itself** (a page that doesn't load, a layout problem on your device, an
-  accessibility issue): open an issue in this repository with the page link, what you expected and what happened,
-  and your browser and device. Please don't post personal data or case details in issues.
+  accessibility issue): open a **[bug report](https://github.com/ShivdaSaj/Sajin-Forensics-Atlas/issues/new?template=bug_report.yml)**
+  with the page link, what happened, what you expected, and your browser and device. Please don't post personal
+  data or case details in issues.
 - **Tool suggestions** belong in the website form above, not in GitHub issues or pull requests, so that every
   suggestion is reviewed in one place.
 

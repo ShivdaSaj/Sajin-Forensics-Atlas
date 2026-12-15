@@ -1,0 +1,167 @@
+name: Bug report
+description: Report a problem with the Forensics Atlas website (a page that doesn't load, a broken feature, a layout or accessibility problem).
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem with **https://forensics.sajinshivdas.online**.
+
+        - **Suggesting a tool, or reporting a broken or outdated entry?** Use the website's [Contribute a tool](https://forensics.sajinshivdas.online/#/contribute) form instead (see the [contributing guide](https://github.com/ShivdaSaj/Sajin-Forensics-Atlas/blob/main/CONTRIBUTING.md)).
+        - **Please don't include** personal data, passwords or details of real cases. This issue is public.
+
+  - type: input
+    id: page
+    attributes:
+      label: Page link
+      description: Copy the address from your browser. Every view has its own link.
+      placeholder: https://forensics.sajinshivdas.online/#/explore/memory-forensics
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Where does the problem happen?
+      options:
+        - Home
+        - Explore (categories, filters, grid or list)
+        - Tool details panel
+        - Search (command palette)
+        - Learning path
+        - Scenario toolkits
+        - Saved shortlist
+        - Contribute a tool form
+        - Themes or light/dark toggle
+        - Menu, header or footer
+        - Whole site / other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem. Include any error message exactly as shown.
+      placeholder: When I select "List" on the Explore page, the results disappear.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: The results should show as a compact list.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest way to see the problem.
+      placeholder: |
+        1. Open https://forensics.sajinshivdas.online/#/explore
+        2. Choose the "Memory Forensics" category
+        3. Select the list view button
+        4. See that ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      description: For example Chrome 131, Firefox 133, Safari 18, Edge 131.
+      placeholder: Chrome 131
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Desktop or laptop
+        - Phone
+        - Tablet
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11, macOS 15, iOS 18, Android 15, Ubuntu 24.04
+    validations:
+      required: false
+
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      description: Only if the problem looks theme-related (colours, contrast, unreadable text).
+      options:
+        - Not sure / not relevant
+        - Midnight
+        - Daylight
+        - Ember
+        - Terminal
+        - Deep Ocean
+        - Paper
+        - High Contrast
+      default: 0
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: Already tried
+      description: These often fix display problems. Tick what you tried.
+      options:
+        - label: Reloaded the page
+        - label: Tried a private / incognito window
+        - label: Tried another browser or device
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recording
+      description: Drag images or a short video here. Crop out anything personal.
+    validations:
+      required: false
+
+  - type: textarea
+    id: console
+    attributes:
+      label: Browser console errors (optional)
+      description: If you know how, open the developer tools (F12), go to Console and paste any red errors.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you submit
+      options:
+        - label: This is a problem with the website, not a tool suggestion or a broken entry (those go through Contribute a tool).
+          required: true
+        - label: I searched the existing issues and this hasn't been reported yet.
+          required: true
+        - label: I haven't included personal data, passwords or case details.
+          required: true
