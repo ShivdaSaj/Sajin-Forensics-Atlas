@@ -135,6 +135,9 @@ the problem in the notes of a new submission using the correct link.
   accessibility issue): open a **[bug report](https://github.com/ShivdaSaj/Sajin-Forensics-Atlas/issues/new?template=bug_report.yml)**
   with the page link, what happened, what you expected, and your browser and device. Please don't post personal
   data or case details in issues.
+- **Ideas for the website** (a new page, filter, view, toolkit, shortcut or accessibility improvement): open a
+  **[feature request](https://github.com/ShivdaSaj/Sajin-Forensics-Atlas/issues/new?template=feature_request.yml)**
+  describing the problem it solves and how it should work.
 - **Tool suggestions** belong in the website form above, not in GitHub issues or pull requests, so that every
   suggestion is reviewed in one place.
 

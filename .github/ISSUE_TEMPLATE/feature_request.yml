@@ -1,0 +1,108 @@
+name: Feature request
+description: Suggest a new feature or an improvement to the Forensics Atlas website (a new page, filter, view, toolkit, shortcut or accessibility improvement).
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **https://forensics.sajinshivdas.online**.
+
+        - **Suggesting a tool, library or resource for the list?** Use the website's [Contribute a tool](https://forensics.sajinshivdas.online/#/contribute) form instead (see the [contributing guide](https://github.com/ShivdaSaj/Sajin-Forensics-Atlas/blob/main/CONTRIBUTING.md)).
+        - **Something broken?** Open a [bug report](https://github.com/ShivdaSaj/Sajin-Forensics-Atlas/issues/new?template=bug_report.yml).
+        - **Please don't include** personal data, passwords or details of real cases. This issue is public.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the site is this about?
+      options:
+        - Home
+        - Explore (categories, filters, grid or list)
+        - Tool details panel
+        - Search (command palette)
+        - Learning path
+        - Scenario toolkits
+        - Saved shortlist
+        - Contribute a tool form
+        - Themes or appearance
+        - Phone or tablet layout
+        - Accessibility
+        - Categories or how the list is organised
+        - Something new / whole site
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe what you are trying to do and what makes it hard today.
+      placeholder: When I prepare a lab for a course, I want to share a set of tools with students, but ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your idea
+      description: What should the site do? Describe how it would look or work from a visitor's point of view.
+      placeholder: Add a "Share shortlist" button on the Saved page that creates a link with the selected tools.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: Anything you do today instead, or other ways this could work.
+      placeholder: Today I use "Copy as Markdown" and paste the list into a document.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who would benefit?
+      multiple: true
+      options:
+        - Students and learners
+        - Educators and trainers
+        - DFIR practitioners and incident responders
+        - CTF players
+        - Researchers and tool developers
+        - Everyone
+    validations:
+      required: true
+
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How important is this to you?
+      options:
+        - Nice to have
+        - Would help me regularly
+        - Blocks something I need to do
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples, sketches or references
+      description: Screenshots, a quick sketch, or links to other sites that do this well. Crop out anything personal.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you submit
+      options:
+        - label: This is a website feature, not a tool suggestion (tools go through Contribute a tool).
+          required: true
+        - label: I searched the existing issues and this hasn't been suggested yet.
+          required: true
+        - label: I haven't included personal data, passwords or case details.
+          required: true
