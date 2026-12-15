@@ -194,6 +194,9 @@ The form matches the atlas itself:
 After sending you get a **reference number**. Every submission is reviewed before it is published; approved
 tools appear in their category.
 
+Read the **[contributing guide](CONTRIBUTING.md)** for what to submit, field limits, how to write a good
+description and how to report a broken or outdated entry.
+
 ![Contribute a tool](docs/screenshots/contribute.jpg)
 
 ## Themes

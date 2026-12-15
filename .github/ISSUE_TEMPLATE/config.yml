@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contribute a tool
+    url: https://forensics.sajinshivdas.online/#/contribute
+    about: Suggest a tool, library or resource, or report a broken or outdated entry, through the website's form. Every submission is reviewed before it is published.
+  - name: Contributing guide
+    url: https://github.com/ShivdaSaj/Sajin-Forensics-Atlas/blob/main/CONTRIBUTING.md
+    about: What to submit, field limits and how the review works.
