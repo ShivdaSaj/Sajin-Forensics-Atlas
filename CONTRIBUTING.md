@@ -8,7 +8,7 @@ published, and approved entries appear in their category on the live site.
 
 **→ [Open the Contribute a tool form](https://forensics.sajinshivdas.online/#/contribute)**
 
-![The Contribute a tool form](docs/screenshots/contribute.jpg)
+![Filling in the Contribute a tool form](docs/demos/contribute.gif)
 
 ## Contents
 

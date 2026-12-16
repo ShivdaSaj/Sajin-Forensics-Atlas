@@ -6,7 +6,7 @@ investigation phase so learners know where to start and professionals find the r
 
 **Live site: https://forensics.sajinshivdas.online**
 
-![Forensics Atlas home page](docs/screenshots/home.jpg)
+![Forensics Atlas home page with the evidence lens](docs/demos/hero.gif)
 
 This repository is the public guide to the website: what it offers, how to use every page and option, and where
 the content comes from. The site's source code is not published here.
@@ -69,7 +69,9 @@ The home page is the starting point:
 - **Live counters**: entries, categories, recommended picks and open-source projects.
 - **Two ways in**: *I'm learning* (a guided path) and *I'm a practitioner* (task-based toolkits).
 
-![Built for every stage of your career](docs/screenshots/home-audiences.jpg)
+![Searching from the home page](docs/demos/search.gif)
+
+<sub>Type a term in the hero search and press Enter: Explore opens with the matching tools.</sub>
 
 ### The evidence lens
 
@@ -78,7 +80,9 @@ plaso, Wireshark and more) and common forensic artifacts (`$MFT`, `Amcache.hve`,
 such as `MZ 90 00`) drift as particle dust. A magnifying lens moves across the field, and wherever it passes the
 dust clears and the names appear sharp and slightly magnified, like evidence coming into focus.
 
-![The evidence lens bringing tool names into focus](docs/screenshots/hero-lens.jpg)
+![The evidence lens following the pointer](docs/demos/lens.gif)
+
+<sub>Move the pointer over the field: the lens follows, clears the dust and names the tool under the crosshair.</sub>
 
 | What you do | What happens |
 | --- | --- |
@@ -100,14 +104,18 @@ Details:
 - **Investigation lifecycle**: every category is mapped to a phase of an investigation. Pick a phase to see the
   categories and tools that belong to it.
 
-![Tools mapped to every investigation phase](docs/screenshots/home-lifecycle.jpg)
+![Choosing investigation phases](docs/demos/lifecycle.gif)
+
+<sub>Select a phase to see what it covers and the categories that support it.</sub>
 
 ## Explore the atlas
 
 `#/explore` lists every entry. The sidebar holds the categories (with entry counts); the main area shows the
 results as cards.
 
-![Explore the atlas](docs/screenshots/explore.jpg)
+![Using Explore: category, filters, list view and sort](docs/demos/explore.gif)
+
+<sub>Pick a category, combine the Active and Advanced filters, switch to the list view and back, then sort A → Z.</sub>
 
 Options on this page:
 
@@ -122,17 +130,8 @@ Options on this page:
 | **Save** (bookmark icon) | Add the entry to your shortlist |
 
 Each category page opens with a banner that explains the category, its experience level, its investigation
-phase and how many entries it has, plus a **Suggest a tool** button.
-
-![A category page](docs/screenshots/category.jpg)
-
-The list layout fits more entries on screen:
-
-![List layout](docs/screenshots/list-view.jpg)
-
-Filters combine and are kept in the address, so a filtered view can be bookmarked or shared:
-
-![Recommended tools for beginners](docs/screenshots/filters.jpg)
+phase and how many entries it has, plus a **Suggest a tool** button. The list layout fits more entries on
+screen. Filters combine and are kept in the address, so a filtered view can be bookmarked or shared.
 
 **Status badges**
 
@@ -154,7 +153,9 @@ Click any entry to open its details panel without leaving the page:
 - **Visit project**, **Save** and **Copy link** (a direct link to this tool);
 - **More in this category**: related tools to compare.
 
-![Tool details panel](docs/screenshots/tool-details.jpg)
+![Opening a tool's details](docs/demos/tool-details.gif)
+
+<sub>Open a tool, check its GitHub badges, save it, copy its link, jump to a related tool, then press Esc.</sub>
 
 Press `Esc` or click outside the panel to close it.
 
@@ -163,7 +164,9 @@ Press `Esc` or click outside the panel to close it.
 Press `Ctrl K` (or `⌘ K` on a Mac), or `/`, from any page. Results cover every tool and category and update as
 you type. Use `↑` `↓` to move, `Enter` to open and `Esc` to close.
 
-![Command palette](docs/screenshots/command-palette.jpg)
+![Searching with the command palette](docs/demos/command-palette.gif)
+
+<sub>Press Ctrl K, type a name, pick a result with the arrow keys and press Enter to open it.</sub>
 
 ## Learning path
 
@@ -178,7 +181,9 @@ you type. Use `↑` `↓` to move, `Enter` to open and `Esc` to close.
 Each step links the right tools and resources, and the page also lists CTFs and challenges, books, blogs and a
 glossary of common DFIR terms.
 
-![Learning path](docs/screenshots/learning-path.jpg)
+![Scrolling the learning path](docs/demos/learning-path.gif)
+
+<sub>The five steps, each with the tools and resources to use.</sub>
 
 ## Scenario toolkits
 
@@ -195,7 +200,9 @@ glossary of common DFIR terms.
 
 Each toolkit can be saved to your shortlist in one click.
 
-![Scenario toolkits](docs/screenshots/toolkits.jpg)
+![Saving a toolkit](docs/demos/toolkits.gif)
+
+<sub>Save a whole toolkit in one click; its tools appear under Saved.</sub>
 
 ## Saved shortlist
 
@@ -207,7 +214,9 @@ kit for a case, a course or a lab.
 
 The shortlist is stored only in your browser; nothing is sent to a server and no account is needed.
 
-![Saved shortlist](docs/screenshots/saved.jpg)
+![Building and exporting a shortlist](docs/demos/saved.gif)
+
+<sub>Bookmark tools, open Saved and copy the list as Markdown.</sub>
 
 ## Contribute a tool
 
@@ -235,14 +244,18 @@ tools appear in their category.
 Read the **[contributing guide](CONTRIBUTING.md)** for what to submit, field limits, how to write a good
 description and how to report a broken or outdated entry.
 
-![Contribute a tool](docs/screenshots/contribute.jpg)
+![Filling in the Contribute a tool form](docs/demos/contribute.gif)
+
+<sub>Open the form from a category (it is pre-selected), see the warning for a link that is already listed, and fill in the details. This recording was cancelled, not sent.</sub>
 
 ## Themes
 
 Choose the look with the theme button in the header (it switches between the site's light and dark themes). The
 site offers seven themes, all designed for readability:
 
-![The seven themes](docs/screenshots/themes.jpg)
+![Switching themes](docs/demos/themes.gif)
+
+<sub>The light/dark button, then each of the seven themes.</sub>
 
 Midnight · Daylight · Ember · Terminal · Deep Ocean · Paper · High Contrast
 
@@ -253,7 +266,9 @@ Your choice is remembered in your browser. The site also follows your system's *
 Every page works down to phone width: a compact menu, the evidence lens below the hero text, swipeable category
 chips, single-column cards, and a full-screen Contribute form.
 
-![The site on a phone](docs/screenshots/mobile.jpg)
+![Using the site on a phone](docs/demos/phone.gif)
+
+<sub>Open the menu, go to Explore, pick a category, open a tool and the Contribute form.</sub>
 
 ## Categories
 
