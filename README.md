@@ -1,6 +1,6 @@
 # Forensics Atlas
 
-**The field guide to digital forensics tooling.** A visual, searchable atlas of 274 curated digital forensics and
+**The field guide to digital forensics tooling.** A visual, searchable atlas of 276 curated digital forensics and
 incident response (DFIR) tools, libraries, labs, CTFs and learning resources in 34 categories, organised by
 investigation phase so learners know where to start and professionals find the right tool fast.
 
@@ -15,8 +15,10 @@ the content comes from. The site's source code is not published here.
 
 ## Contents
 
+- [What's new](#whats-new)
 - [At a glance](#at-a-glance)
 - [Home](#home)
+  - [The evidence lens](#the-evidence-lens)
 - [Explore the atlas](#explore-the-atlas)
 - [Tool details](#tool-details)
 - [Search everything (command palette)](#search-everything-command-palette)
@@ -35,11 +37,20 @@ the content comes from. The site's source code is not published here.
 
 ---
 
+## What's new
+
+- **The evidence lens** (December 2026): the home page hero is now an animated magnifier. Real tool and artifact
+  names drift as particle dust, and a moving lens brings them into focus and names the tool under it.
+  [See how it works](#the-evidence-lens).
+- **Contribute a tool**: suggest a tool, library or resource from any page; every submission is reviewed before
+  it is published. See the [contributing guide](CONTRIBUTING.md).
+- The list keeps growing: 276 entries in 34 categories, 8 recommended picks.
+
 ## At a glance
 
 | | |
 | --- | --- |
-| **Entries** | 274 tools, libraries and resources (212 open source, 7 recommended picks) |
+| **Entries** | 276 tools, libraries and resources (213 open source, 8 recommended picks) |
 | **Categories** | 34, grouped into Tools, Learn, Resources and Develop |
 | **Investigation lifecycle** | Prepare → Identify → Acquire → Preserve → Examine → Analyze → Report |
 | **Pages** | Home, Explore, Learn, Toolkits, Saved, plus the Contribute a tool pop-up |
@@ -51,6 +62,7 @@ the content comes from. The site's source code is not published here.
 
 The home page is the starting point:
 
+- **The evidence lens**: an animated magnifier over a field of real tool names (see below).
 - **Hero search**: type a term (for example *memory*, *registry*, *iOS*) and jump straight to matching tools.
 - **Popular shortcuts** to the most-used categories: Memory Forensics, Mobile Forensics, Windows Artifacts,
   CTFs and Challenges, Network Forensics.
@@ -58,6 +70,32 @@ The home page is the starting point:
 - **Two ways in**: *I'm learning* (a guided path) and *I'm a practitioner* (task-based toolkits).
 
 ![Built for every stage of your career](docs/screenshots/home-audiences.jpg)
+
+### The evidence lens
+
+The right side of the hero is an "evidence field": names of real tools from the atlas (Autopsy, Volatility,
+plaso, Wireshark and more) and common forensic artifacts (`$MFT`, `Amcache.hve`, `NTUSER.DAT`, file-header bytes
+such as `MZ 90 00`) drift as particle dust. A magnifying lens moves across the field, and wherever it passes the
+dust clears and the names appear sharp and slightly magnified, like evidence coming into focus.
+
+![The evidence lens bringing tool names into focus](docs/screenshots/hero-lens.jpg)
+
+| What you do | What happens |
+| --- | --- |
+| Nothing | The lens drifts slowly across the field on its own |
+| Move the mouse over the hero | The lens follows your pointer with a smooth, springy motion, then drifts again when you stop |
+| Tap the field (phone or tablet) | The lens moves to where you tapped |
+| Read the **Lens · identified** panel | It names the tool under the lens and its category; click it to open that tool |
+
+Details:
+
+- The lens has a crosshair, a glowing rim and a slowly rotating ring of tick marks labelled
+  *EXAMINING · EVIDENCE · 1.12×*, with a faint colour fringe at its edge.
+- It follows the site's theme, including the light themes and High Contrast.
+- If your system asks for **reduced motion**, the dust stays still and the lens only moves when you point at it.
+- It pauses when the hero is scrolled out of view or the tab is in the background, so it doesn't use power while
+  you aren't looking at it.
+- It is decorative: the same tools are all reachable from search, Explore and the category pages.
 
 - **Investigation lifecycle**: every category is mapped to a phase of an investigation. Pick a phase to see the
   categories and tools that belong to it.
@@ -212,8 +250,8 @@ Your choice is remembered in your browser. The site also follows your system's *
 
 ## Phone and tablet
 
-Every page works down to phone width: a compact menu, swipeable category chips, single-column cards, and a
-full-screen Contribute form.
+Every page works down to phone width: a compact menu, the evidence lens below the hero text, swipeable category
+chips, single-column cards, and a full-screen Contribute form.
 
 ![The site on a phone](docs/screenshots/mobile.jpg)
 
@@ -222,8 +260,8 @@ full-screen Contribute form.
 | Group | Categories (entries) |
 | --- | --- |
 | **Tools** | Tool Directories (2), Distributions (5), Frameworks (15), Live Forensics (6), IOC Scanner (5), Acquisition (20), Imaging (4), Carving (5), Memory Forensics (6), Network Forensics (5), Windows Artifacts (9), NTFS/MFT Processing (8), OS X Forensics (6), Mobile Forensics (8), Docker Forensics (2), Internet Artifacts (5), Timeline Analysis (5), Disk image handling (4), Decryption (2), Management (3), Picture Analysis (2), Metadata Forensics (6), Steganography (3) |
-| **Learn** | Learn Forensics (1), CTFs and Challenges (10) |
-| **Resources** | Collections (2), Web (3), Blogs (5), Books (3), File System Corpora (2), Other (4), Labs (1), Related Awesome Lists (13) |
+| **Learn** | Learn Forensics (1), CTFs and Challenges (11) |
+| **Resources** | Collections (3), Web (3), Blogs (5), Books (3), File System Corpora (2), Other (4), Labs (1), Related Awesome Lists (13) |
 | **Develop** | Forensic Libraries (94) |
 
 Counts reflect the list at the time of writing; the live site always shows the current numbers.
