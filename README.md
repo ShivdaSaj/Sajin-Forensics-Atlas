@@ -135,7 +135,7 @@ Options on this page:
 | Option | What it does |
 | --- | --- |
 | **Category** (sidebar) | Show one category. Subcategories are indented under their parent |
-| **Filter box** | Narrow results by name, description or language |
+| **Filter box** | Narrow results by name, description, tag or language |
 | **Maintenance status** | Any · Recommended · Active · Unmaintained · Archived |
 | **Experience level** | Any · Beginner · Intermediate · Advanced |
 | **Sort** | Relevance · A → Z · Status |
@@ -161,6 +161,7 @@ Click any entry to open its details panel without leaving the page:
 
 - name, description, status, experience level and investigation phase;
 - website, repository and category;
+- for tools from NIST's catalog, links to the tool's page and similar tools in the **NIST Catalog** tab;
 - GitHub badges where available (stars, last commit, licence, top language);
 - notes such as "No commits for 2+ years";
 - **Visit project**, **Save** and **Copy link** (a direct link to this tool);
@@ -264,7 +265,7 @@ How to use it:
 ## NIST Catalog
 
 The **NIST Catalog** tab lets you search the
-[NIST Computer Forensics Tools & Techniques Catalog](https://toolcatalog.nist.gov/), run by NIST's Computer Forensics
+NIST Computer Forensics Tools & Techniques Catalog (NIST CFTT), run by NIST's Computer Forensics
 Tool Testing (CFTT) program with DHS, without leaving the atlas. It answers the question "which tools can do *this*?":
 NIST describes 41 forensic functionalities (disk imaging, deleted file recovery, mobile acquisition, memory capture,
 drone forensics and more), each with technical parameters such as supported interfaces, image formats or hash
@@ -278,7 +279,7 @@ algorithms, and lists the tools whose developers reported them.
   *APFS*); matching functionalities are suggested too.
 - **Filters**: host operating system, tools that list a test report, and tools that are also in the atlas.
   Sort by name, most recently updated or most functionalities.
-- **Tool pages**: version, release date, host OS, links to the developer and tool description, test reports, and
+- **Tool pages**: version, release date, host OS, links to the developer's site and test reports, and
   the parameters reported for each functionality, with an **Open in the atlas** button when the tool is also listed
   here.
 - **Taxonomy**: every functionality's parameters and options, with tool counts, searchable.
@@ -294,8 +295,7 @@ algorithms, and lists the tools whose developers reported them.
 
 The tab shows a snapshot of NIST's catalog, refreshed from time to time; the date is shown on the page. As NIST notes,
 tool information is provided by each developer, a listing does not mean a tool has been tested, and the order of
-results is not a recommendation. Tool developers can submit or update their entries
-[with NIST](https://toolcatalog.nist.gov/developers/index.php).
+results is not a recommendation. Tool developers submit and update their entries with NIST.
 
 ### NIST tools in the atlas
 
@@ -310,8 +310,11 @@ tool is filed under the one that fits it best, based on the functions NIST lists
 - Two new categories hold what had no home before: **Media Sanitization** (drive and mobile erasers) and
   **Search & Hash Analysis** (string search and hashing tools).
 - Each entry says which NIST functions it is listed for, with the version and release date the developer reported,
-  and links to the developer's site, the NIST listing and any test report the developer supplied. Search for
-  *NIST* in Explore to list them together.
+  and links to the developer's site and any test report the developer supplied. Every entry carries a **NIST CFTT**
+  tag: search *NIST CFTT* in Explore or the command palette to list them all.
+- Open any of these entries and its details panel has a **NIST Catalog** row: a link to the tool's page in the NIST
+  Catalog tab (its technical parameters), and a button for each NIST function it is listed for, which opens the
+  catalog's search filtered to that function, so you can compare similar tools without leaving the site.
 - Tools the atlas already had (Autopsy, The Sleuth Kit, PhotoRec, Velociraptor and others) were not duplicated.
 
 ## Contribute a tool
