@@ -291,7 +291,7 @@ algorithms, and lists the tools whose developers reported them.
 
 ![Searching the NIST Catalog by functionality and parameters](docs/demos/nist-catalog.gif)
 
-<sub>Choose Disk Imaging, require E01 images and SHA2-256 hashing, search for a tool and open its page.</sub>
+<sub>Choose Disk Imaging, require E01 images and SHA2-256 hashing, search for a tool and open its page, jump to its atlas entry, and use the entry's NIST Catalog link to return to the filtered catalog.</sub>
 
 The tab shows a snapshot of NIST's catalog, refreshed from time to time; the date is shown on the page. As NIST notes,
 tool information is provided by each developer, a listing does not mean a tool has been tested, and the order of
