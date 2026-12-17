@@ -393,7 +393,7 @@ chips, single-column cards, and a full-screen Contribute form.
 
 ![Using the site on a phone](docs/demos/phone.gif)
 
-<sub>Open the menu, go to Explore, pick a category, open a tool and the Contribute form.</sub>
+<sub>Open the menu, go to Explore, pick a category (with its NIST Catalog row), open a tool, tap Drone Forensics to see those tools in the NIST Catalog, then open the Contribute form.</sub>
 
 ## Categories
 
