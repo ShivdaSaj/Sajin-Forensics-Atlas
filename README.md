@@ -128,7 +128,7 @@ results as cards.
 
 ![Using Explore: category, filters, list view and sort](docs/demos/explore.gif)
 
-<sub>Pick a category, combine the Active and Advanced filters, switch to the list view and back, then sort A → Z.</sub>
+<sub>Pick a category (its banner lists its functions in the NIST Catalog), combine the Active and Advanced filters, switch to the list view and back, sort A → Z, then open the NIST Catalog filtered to the category's function.</sub>
 
 Options on this page:
 
