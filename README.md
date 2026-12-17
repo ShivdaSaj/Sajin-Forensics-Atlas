@@ -1,7 +1,7 @@
 # Forensics Atlas
 
-**The field guide to digital forensics tooling.** A visual, searchable atlas of 276 curated digital forensics and
-incident response (DFIR) tools, libraries, labs, CTFs and learning resources in 34 categories, organised by
+**The field guide to digital forensics tooling.** A visual, searchable atlas of 519 digital forensics and
+incident response (DFIR) tools, libraries, labs, CTFs and learning resources in 36 categories, organised by
 investigation phase so learners know where to start and professionals find the right tool fast.
 
 **Live site: https://forensics.sajinshivdas.online**
@@ -41,6 +41,9 @@ the content comes from. The site's source code is not published here.
 
 ## What's new
 
+- **NIST tools in every category** (December 2026): all 256 tools from NIST's Computer Forensics Tools & Techniques
+  Catalog are now regular atlas entries, filed under the atlas's own categories, bringing the atlas to 519 entries.
+  Two categories are new: **Media Sanitization** and **Search & Hash Analysis**. [See how](#nist-tools-in-the-atlas).
 - **NIST Catalog** (December 2026): a new **NIST Catalog** tab that brings NIST's Computer Forensics Tools &
   Techniques Catalog into the atlas: 256 tools across 41 forensic functionalities, searchable by what they do and
   by technical parameters. [See the NIST Catalog](#nist-catalog).
@@ -52,14 +55,14 @@ the content comes from. The site's source code is not published here.
   [See how it works](#the-evidence-lens).
 - **Contribute a tool**: suggest a tool, library or resource from any page; every submission is reviewed before
   it is published. See the [contributing guide](CONTRIBUTING.md).
-- The list keeps growing: 276 entries in 34 categories, 8 recommended picks.
+- The list keeps growing: 519 entries in 36 categories, 8 recommended picks.
 
 ## At a glance
 
 | | |
 | --- | --- |
-| **Entries** | 276 tools, libraries and resources (213 open source, 8 recommended picks) |
-| **Categories** | 34, grouped into Tools, Learn, Resources and Develop |
+| **Entries** | 519 tools, libraries and resources (219 open source, 8 recommended picks; 243 added from NIST's catalog) |
+| **Categories** | 36, grouped into Tools, Learn, Resources and Develop |
 | **Investigation lifecycle** | Prepare → Identify → Acquire → Preserve → Examine → Analyze → Report |
 | **Templates** | 22 forensic templates with 40 download links from their publishers |
 | **NIST Catalog** | 256 tools and techniques in 41 forensic functionalities, from NIST's catalog |
@@ -294,6 +297,23 @@ tool information is provided by each developer, a listing does not mean a tool h
 results is not a recommendation. Tool developers can submit or update their entries
 [with NIST](https://toolcatalog.nist.gov/developers/index.php).
 
+### NIST tools in the atlas
+
+Every tool from the NIST catalog is also a regular atlas entry, so it shows up in **Explore**, search, the command
+palette and your **Saved** list like any other tool. The atlas's own categories stay the main structure; each NIST
+tool is filed under the one that fits it best, based on the functions NIST lists for it:
+
+- Mobile, drone, GPS, vehicle and smartwatch tools → **Mobile Forensics**; write blockers and forensic copy tools →
+  **Acquisition**; disk imagers → **Imaging**; browser, email, chat, social media and cloud tools → **Internet
+  Artifacts**; password recovery → **Decryption**; deleted-file recovery and carving → **Carving**; image and video
+  analysis → **Picture Analysis**; full forensic suites → **Frameworks**.
+- Two new categories hold what had no home before: **Media Sanitization** (drive and mobile erasers) and
+  **Search & Hash Analysis** (string search and hashing tools).
+- Each entry says which NIST functions it is listed for, with the version and release date the developer reported,
+  and links to the developer's site, the NIST listing and any test report the developer supplied. Search for
+  *NIST* in Explore to list them together.
+- Tools the atlas already had (Autopsy, The Sleuth Kit, PhotoRec, Velociraptor and others) were not duplicated.
+
 ## Contribute a tool
 
 Know a tool, library or resource that belongs in the atlas? Open **Contribute a tool** from the menu, from the
@@ -350,7 +370,7 @@ chips, single-column cards, and a full-screen Contribute form.
 
 | Group | Categories (entries) |
 | --- | --- |
-| **Tools** | Tool Directories (2), Distributions (5), Frameworks (15), Live Forensics (6), IOC Scanner (5), Acquisition (20), Imaging (4), Carving (5), Memory Forensics (6), Network Forensics (5), Windows Artifacts (9), NTFS/MFT Processing (8), OS X Forensics (6), Mobile Forensics (8), Docker Forensics (2), Internet Artifacts (5), Timeline Analysis (5), Disk image handling (4), Decryption (2), Management (3), Picture Analysis (2), Metadata Forensics (6), Steganography (3) |
+| **Tools** | Tool Directories (2), Distributions (6), Frameworks (40), Live Forensics (10), IOC Scanner (5), Acquisition (45), Imaging (26), Media Sanitization (18), Carving (17), Search & Hash Analysis (7), Memory Forensics (16), Network Forensics (10), Windows Artifacts (15), NTFS/MFT Processing (8), OS X Forensics (7), Mobile Forensics (44), Docker Forensics (2), Internet Artifacts (34), Timeline Analysis (5), Disk image handling (4), Decryption (19), Management (4), Picture Analysis (21), Metadata Forensics (7), Steganography (7) |
 | **Learn** | Learn Forensics (1), CTFs and Challenges (11) |
 | **Resources** | Collections (3), Web (3), Blogs (5), Books (3), File System Corpora (2), Other (4), Labs (1), Related Awesome Lists (13) |
 | **Develop** | Forensic Libraries (94) |
