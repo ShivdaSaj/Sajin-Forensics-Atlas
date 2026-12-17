@@ -178,8 +178,16 @@ Press `Esc` or click outside the panel to close it.
 
 ## Search everything (command palette)
 
-Press `Ctrl K` (or `⌘ K` on a Mac), or `/`, from any page. Results cover every tool and category and update as
-you type. Use `↑` `↓` to move, `Enter` to open and `Esc` to close.
+Press `Ctrl K` (or `⌘ K` on a Mac), or `/`, or click **Search 519 tools…** in the top bar, from any page. The search
+box covers the whole atlas, all 519 tools and resources in 36 categories, and says so ("Search 519 tools & resources
+in 36 categories…"). The counts come from the live list, so they stay current as entries are added.
+
+- **Before you type**, it lists all 36 categories, grouped as in Explore (Tools, Learn, Resources, Develop), with
+  their entry counts.
+- **As you type**, results cover every entry's name, description, category, language and tags (for example
+  *NIST CFTT* or *media sanitization*), plus matching categories, tools from the [NIST Catalog](#nist-catalog), and a
+  "Search the NIST catalog" shortcut.
+- Use `↑` `↓` to move, `Enter` to open and `Esc` to close.
 
 ![Searching with the command palette](docs/demos/command-palette.gif)
 
