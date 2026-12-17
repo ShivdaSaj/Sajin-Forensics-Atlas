@@ -26,6 +26,7 @@ the content comes from. The site's source code is not published here.
 - [Scenario toolkits](#scenario-toolkits)
 - [Saved shortlist](#saved-shortlist)
 - [Template library](#template-library)
+- [NIST Catalog](#nist-catalog)
 - [Contribute a tool](#contribute-a-tool)
 - [Themes](#themes)
 - [Phone and tablet](#phone-and-tablet)
@@ -40,6 +41,9 @@ the content comes from. The site's source code is not published here.
 
 ## What's new
 
+- **NIST Catalog** (December 2026): a new **NIST Catalog** tab that brings NIST's Computer Forensics Tools &
+  Techniques Catalog into the atlas: 256 tools across 41 forensic functionalities, searchable by what they do and
+  by technical parameters. [See the NIST Catalog](#nist-catalog).
 - **Template library** (December 2026): a new **Templates** tab with 22 digital forensics templates: evidence
   and submission forms, chain-of-custody forms, incident handling worksheets, a report template and reference
   guides, with 40 checked download links. [See the template library](#template-library).
@@ -58,7 +62,8 @@ the content comes from. The site's source code is not published here.
 | **Categories** | 34, grouped into Tools, Learn, Resources and Develop |
 | **Investigation lifecycle** | Prepare → Identify → Acquire → Preserve → Examine → Analyze → Report |
 | **Templates** | 22 forensic templates with 40 download links from their publishers |
-| **Pages** | Home, Explore, Learn, Toolkits, Templates, Saved, plus the Contribute a tool pop-up |
+| **NIST Catalog** | 256 tools and techniques in 41 forensic functionalities, from NIST's catalog |
+| **Pages** | Home, Explore, Learn, Toolkits, Templates, NIST Catalog, Saved, plus the Contribute a tool pop-up |
 | **Filters** | Category, maintenance status, experience level, free-text search, sort |
 | **Themes** | 7 colour themes with a light/dark toggle |
 | **Works on** | Desktop, tablet and phone; keyboard friendly; no sign-up, no tracking cookies |
@@ -253,6 +258,42 @@ How to use it:
 
 <sub>Filter to free downloads, search for incident handling forms and open the SANS set's downloads.</sub>
 
+## NIST Catalog
+
+The **NIST Catalog** tab lets you search the
+[NIST Computer Forensics Tools & Techniques Catalog](https://toolcatalog.nist.gov/), run by NIST's Computer Forensics
+Tool Testing (CFTT) program with DHS, without leaving the atlas. It answers the question "which tools can do *this*?":
+NIST describes 41 forensic functionalities (disk imaging, deleted file recovery, mobile acquisition, memory capture,
+drone forensics and more), each with technical parameters such as supported interfaces, image formats or hash
+algorithms, and lists the tools whose developers reported them.
+
+- **Search by functionality**: choose a functionality from the sidebar (grouped into acquisition, memory and live
+  response, recovery and search, systems and applications, mobile and IoT, images and video, and suites), then
+  **refine by technical parameters**. A tool must match at least one option you pick in a parameter, and every parameter
+  you use; each option shows how many tools report it.
+- **Search everything**: type a tool, developer, file format, device or app (for example *WhatsApp*, *E01* or
+  *APFS*); matching functionalities are suggested too.
+- **Filters**: host operating system, tools that list a test report, and tools that are also in the atlas.
+  Sort by name, most recently updated or most functionalities.
+- **Tool pages**: version, release date, host OS, links to the developer and tool description, test reports, and
+  the parameters reported for each functionality, with an **Open in the atlas** button when the tool is also listed
+  here.
+- **Taxonomy**: every functionality's parameters and options, with tool counts, searchable.
+- **Coverage & gaps**: how many tools cover each functionality, which have one tool or none, options no tool reports,
+  and how current the entries are.
+- **Share and export**: the address bar keeps your functionality, parameters and search, so a link reopens the same
+  results; copy the results as Markdown or download them as CSV.
+- The **command palette** (`Ctrl K`) finds NIST catalog tools too.
+
+![Searching the NIST Catalog by functionality and parameters](docs/demos/nist-catalog.gif)
+
+<sub>Choose Disk Imaging, require E01 images and SHA2-256 hashing, search for a tool and open its page.</sub>
+
+The tab shows a snapshot of NIST's catalog, refreshed from time to time; the date is shown on the page. As NIST notes,
+tool information is provided by each developer, a listing does not mean a tool has been tested, and the order of
+results is not a recommendation. Tool developers can submit or update their entries
+[with NIST](https://toolcatalog.nist.gov/developers/index.php).
+
 ## Contribute a tool
 
 Know a tool, library or resource that belongs in the atlas? Open **Contribute a tool** from the menu, from the
@@ -361,6 +402,10 @@ submissions; new entries appear as soon as they are published.
 
 **Are the templates free?** Most are. Each template shows its access level; a few need an account or are sold
 by their publisher, and the atlas says so before you click.
+
+**What is the NIST Catalog tab?** A searchable copy of NIST's Computer Forensics Tools & Techniques Catalog,
+so you can find tools by forensic function and technical parameters. Its data comes from NIST and tool developers;
+the rest of the atlas is curated separately.
 
 **Where are my saved tools stored?** Only in your browser. Clearing site data or switching browsers starts a new
 list, so use **Copy as Markdown** to keep a copy.
