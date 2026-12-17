@@ -317,6 +317,19 @@ tool is filed under the one that fits it best, based on the functions NIST lists
   catalog's search filtered to that function, so you can compare similar tools without leaving the site.
 - Tools the atlas already had (Autopsy, The Sleuth Kit, PhotoRec, Velociraptor and others) were not duplicated.
 
+### Reusable as a skill
+
+The NIST Catalog feature is also packaged as a reusable Claude skill, **nist-tool-catalog**, so the same searchable
+catalog can be added to another website. It bundles:
+
+- the catalog page as a dependency-free script with its own themable styles: search by functionality and technical
+  parameters, tool pages, taxonomy, and coverage and gaps, working inside a site's router or standalone;
+- a ready snapshot of the catalog data, and scripts to refresh it from NIST that stop if NIST's page layout changes;
+- a data test, a runnable demo page and integration notes, including how to badge a site's own entries that are also in
+  the catalog.
+
+The skill is maintained in the site's private repository and is not published here.
+
 ## Contribute a tool
 
 Know a tool, library or resource that belongs in the atlas? Open **Contribute a tool** from the menu, from the
