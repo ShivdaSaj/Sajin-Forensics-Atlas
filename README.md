@@ -143,7 +143,10 @@ Options on this page:
 | **Save** (bookmark icon) | Add the entry to your shortlist |
 
 Each category page opens with a banner that explains the category, its experience level, its investigation
-phase and how many entries it has, plus a **Suggest a tool** button. The list layout fits more entries on
+phase and how many entries it has, plus a **Suggest a tool** button. Categories that match functions in NIST's
+catalog also show an **In the NIST Catalog** row: one button per function with its tool count (for example Disk
+Imaging on the Imaging page, or Drone Forensics on Mobile Forensics), each opening the
+[NIST Catalog](#nist-catalog) filtered to that function. The list layout fits more entries on
 screen. Filters combine and are kept in the address, so a filtered view can be bookmarked or shared.
 
 **Status badges**
@@ -315,6 +318,8 @@ tool is filed under the one that fits it best, based on the functions NIST lists
 - Open any of these entries and its details panel has a **NIST Catalog** row: a link to the tool's page in the NIST
   Catalog tab (its technical parameters), and a button for each NIST function it is listed for, which opens the
   catalog's search filtered to that function, so you can compare similar tools without leaving the site.
+- The category pages work the same way: each one lists its NIST functions in an **In the NIST Catalog** row. A
+  function with no tools (Smartwatch Extraction/Analysis, for now) shows 0, a gap in NIST's catalog.
 - Tools the atlas already had (Autopsy, The Sleuth Kit, PhotoRec, Velociraptor and others) were not duplicated.
 
 ### Reusable as a skill
