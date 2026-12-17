@@ -260,7 +260,7 @@ How to use it:
 
 ![Filtering the template library and opening a template's downloads](docs/demos/templates.gif)
 
-<sub>Filter to free downloads, search for incident handling forms and open the SANS set's downloads.</sub>
+<sub>Browse the coverage matrix and the gaps and recommendations, then filter to free downloads, search for incident handling forms and open the SANS set's downloads.</sub>
 
 ## NIST Catalog
 
