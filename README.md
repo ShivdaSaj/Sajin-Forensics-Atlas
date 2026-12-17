@@ -191,7 +191,7 @@ in 36 categories…"). The counts come from the live list, so they stay current 
 
 ![Searching with the command palette](docs/demos/command-palette.gif)
 
-<sub>Press Ctrl K, type a name, pick a result with the arrow keys and press Enter to open it.</sub>
+<sub>Click Search 519 tools…, scroll all 36 categories, search a tag (media sanitization), then type a name, pick a result with the arrow keys and press Enter to open it.</sub>
 
 ## Learning path
 
