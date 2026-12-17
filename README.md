@@ -25,6 +25,7 @@ the content comes from. The site's source code is not published here.
 - [Learning path](#learning-path)
 - [Scenario toolkits](#scenario-toolkits)
 - [Saved shortlist](#saved-shortlist)
+- [Template library](#template-library)
 - [Contribute a tool](#contribute-a-tool)
 - [Themes](#themes)
 - [Phone and tablet](#phone-and-tablet)
@@ -39,6 +40,9 @@ the content comes from. The site's source code is not published here.
 
 ## What's new
 
+- **Template library** (December 2026): a new **Templates** tab with 22 digital forensics templates: evidence
+  and submission forms, chain-of-custody forms, incident handling worksheets, a report template and reference
+  guides, with 40 checked download links. [See the template library](#template-library).
 - **The evidence lens** (December 2026): the home page hero is now an animated magnifier. Real tool and artifact
   names drift as particle dust, and a moving lens brings them into focus and names the tool under it.
   [See how it works](#the-evidence-lens).
@@ -53,7 +57,8 @@ the content comes from. The site's source code is not published here.
 | **Entries** | 276 tools, libraries and resources (213 open source, 8 recommended picks) |
 | **Categories** | 34, grouped into Tools, Learn, Resources and Develop |
 | **Investigation lifecycle** | Prepare → Identify → Acquire → Preserve → Examine → Analyze → Report |
-| **Pages** | Home, Explore, Learn, Toolkits, Saved, plus the Contribute a tool pop-up |
+| **Templates** | 22 forensic templates with 40 download links from their publishers |
+| **Pages** | Home, Explore, Learn, Toolkits, Templates, Saved, plus the Contribute a tool pop-up |
 | **Filters** | Category, maintenance status, experience level, free-text search, sort |
 | **Themes** | 7 colour themes with a light/dark toggle |
 | **Works on** | Desktop, tablet and phone; keyboard friendly; no sign-up, no tracking cookies |
@@ -218,6 +223,36 @@ The shortlist is stored only in your browser; nothing is sent to a server and no
 
 <sub>Bookmark tools, open Saved and copy the list as Markdown.</sub>
 
+## Template library
+
+The **Templates** tab collects ready-to-use paperwork for digital forensic work in one place:
+
+- **Evidence and submission forms** from forensic labs and agencies (for example DSU's Madison Cyber Labs and the
+  Texas DPS crime lab).
+- **Chain-of-custody forms** from NIST, SANS and Forensic Focus.
+- **Incident handling worksheets**: the SANS incident handling forms, the MS-ISAC worksheet and the NIJ sample
+  worksheets.
+- **Template packs** such as Evidence First (forms A0–A4) and Zekastra (forms F-01–F-09).
+- **A master digital evidence form and an examination report template** that you can copy and fill in.
+- **Reference guides**: the SWGDE model SOP for computer forensics, NIST IR 8387 on evidence preservation and
+  INTERPOL's guidelines for first responders.
+
+How to use it:
+
+- **Find a template**: search by name or field, or filter by pack, type (form, pack, worksheet, report, guide
+  and more) and **access**: free download, free to read online, account needed, paid or link not verified.
+- **Open a template** to see what it records, section by section, and which template packs include it.
+- **Downloads**: each template lists its official files (PDF, Word or web form) with a badge for the access
+  level, the licence and the date the links were last checked. Files open on the publisher's own site; the atlas
+  links to them rather than copying them.
+- **Copy Markdown / Download .md**: take the template's fields with you as a Markdown checklist.
+- **Coverage matrix and gap analysis**: further down the tab, see which sections each form includes, what the
+  three template packs add, the sections no form covers, and recommendations for a complete evidence form.
+
+![Filtering the template library and opening a template's downloads](docs/demos/templates.gif)
+
+<sub>Filter to free downloads, search for incident handling forms and open the SANS set's downloads.</sub>
+
 ## Contribute a tool
 
 Know a tool, library or resource that belongs in the atlas? Open **Contribute a tool** from the menu, from the
@@ -323,6 +358,9 @@ broken or outdated entry, submit it with a note explaining what changed.
 
 **How often is the list updated?** The site follows various curated list and approved community
 submissions; new entries appear as soon as they are published.
+
+**Are the templates free?** Most are. Each template shows its access level; a few need an account or are sold
+by their publisher, and the atlas says so before you click.
 
 **Where are my saved tools stored?** Only in your browser. Clearing site data or switching browsers starts a new
 list, so use **Copy as Markdown** to keep a copy.
